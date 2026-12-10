@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+src-tauri/target/
+src-tauri/gen/
+# Tauri updater signing key — PRIVATE. Never commit. The matching public
+# key lives in src-tauri/tauri.conf.json (plugins.updater.pubkey).
+.tauri-signing-key
+.tauri-signing-key.pub
+*.log
+.DS_Store
+Thumbs.db
